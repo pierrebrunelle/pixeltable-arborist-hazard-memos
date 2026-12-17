@@ -1,0 +1,19 @@
+# Pixeltable project configuration (https://docs.pixeltable.com).
+# Entry 1 is your local database. Entry 2 is a Pixeltable Cloud database:
+# replace 'pxt://<your-org>:<your-db>' with your own org and database before `pxt db update`.
+
+[pixeltable]
+time_zone = 'America/Los_Angeles'
+
+[[pixeltable.database]]
+name = 'local'
+exclude = ['logs/**', '__pycache__/**', 'publish/**', 'labels/**', 'data/**', 'probe_*', 'repro_*', 'scratch*', 'make_audio.py']
+
+[[pixeltable.database]]
+name = 'pxt://<your-org>:<your-db>'
+cpu = 1
+memory_mb = 4096
+disk_gb = 10
+workers = 1
+system_dependencies = ['ffmpeg']
+exclude = ['logs/**', '__pycache__/**', 'publish/**', 'labels/**', 'data/**', 'probe_*', 'repro_*', 'scratch*', 'make_audio.py']

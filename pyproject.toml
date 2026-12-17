@@ -1,0 +1,21 @@
+[project]
+name = "pixeltable-arborist-hazard-memos"
+version = "0.1.0"
+description = "Arborist hazard memos: street-walk voice memos transcribed with WhisperX, sent out as an Excel label sheet, re-imported with import_excel, validated with a Pydantic model and diffed across table versions - built with Pixeltable"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{ name = "Pierre Brunelle" }]
+keywords = ["pixeltable", "multimodal", "ai", "computed-columns", "data-infrastructure", "arborist-hazard-memos"]
+dependencies = [
+    "pixeltable>=0.7.27",
+    "openai",
+    "openpyxl",
+    "whisperx",
+    "pandas",
+]
+
+[project.urls]
+Homepage = "https://pixeltable.com"
+Documentation = "https://docs.pixeltable.com"
+Pixeltable = "https://github.com/pixeltable/pixeltable"

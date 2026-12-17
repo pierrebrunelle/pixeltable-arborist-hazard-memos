@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt this example app, please cite it using these metadata."
+type: software
+title: "arborist hazard memos labeling round-trip built with Pixeltable"
+abstract: "Arborist hazard memos: street-walk voice memos transcribed with WhisperX, sent out as an Excel label sheet, re-imported with import_excel, validated with a Pydantic model and diffed across table versions."
+authors:
+  - given-names: "Pierre"
+    family-names: "Brunelle"
+repository-code: "https://github.com/pierrebrunelle/pixeltable-arborist-hazard-memos"
+url: "https://pierrebrunelle.github.io/awesome-pixeltable-apps/"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-17
+keywords:
+  - "pixeltable"
+  - "pixeltable-example"
+  - "python"
+  - "data-labeling"
+  - "arborist"
+  - "whisperx"
+  - "data-versioning"
+  - "multimodal"
+  - "ai"
+  - "data-infrastructure"
